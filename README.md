@@ -1,5 +1,9 @@
 # Hi there 👋
 ## My contributions to the Android world
+- **Adyen Android SDK: a single failed status poll aborts an already-authorized BLIK payment**  
+  Reported the issue and proposed a fix.  
+  🐛 Issue: https://github.com/Adyen/adyen-android/issues/2911
+  
 - **Android Emulator audio severely distorted on macOS with multi-channel audio interfaces**  
   Reported and helped fix the issue.  
   🐛 Issue: https://issuetracker.google.com/issues/506475581
