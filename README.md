@@ -20,3 +20,7 @@
 - **Google Maps Compose rendering glitch in separate windows**  
   Provided a workaround.  
   💡 Workaround: https://github.com/googlemaps/android-maps-compose/issues/588#issuecomment-4020106225
+
+- **Compose Material3 `PullToRefreshBox` plays an overscroll animation when the refresh threshold isn't reached**  
+  Reported the bug with a minimal reproduction; fixed by Google in AndroidX.  
+  🐛 Issue: https://issuetracker.google.com/issues/381594319  
